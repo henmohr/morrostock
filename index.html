@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morrostock 2026 · Guia de Artistas</title>
+<meta name="description" content="Guia de artistas do Morrostock 2026 — Reconstruir RS Parte II (10 a 13 de dezembro, Santa Maria/RS): perfil, estilo e hits para escutar antes do festival.">
+<style>
+:root{--bg:#0b0f0c;--surface:#131a14;--surface2:#1a231b;--border:#2a352c;
+--text:#e8ede6;--muted:#9aa69a;--accent:#a3e635;--accent2:#f4a259;--link:#8fd460}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.hero{padding:56px 0 30px;background:linear-gradient(160deg,#101a10 0%,#0b0f0c 55%,#0b0f0c 100%);border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:6px 14px;background:var(--surface)}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,5vw,46px);line-height:1.15;margin:18px 0 10px;font-weight:700}
+h1 em{color:var(--accent2);font-style:normal}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.meta span{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 14px;font-size:14px;color:var(--text)}
+.meta b{color:var(--accent)}
+.context{color:var(--muted);font-size:15px;max-width:70ch}
+.context a{color:var(--link)}
+.toolbar{position:sticky;top:0;z-index:50;background:rgba(11,15,12,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:12px 0}
+.toolbar-inner{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#search{flex:1 1 240px;min-width:200px;background:var(--surface);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:10px 14px;font-size:15px;outline:none}
+#search:focus{border-color:var(--accent)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--surface);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;transition:.15s}
+.chip:hover{color:var(--text)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#0b0f0c;font-weight:600}
+.count{font-size:13px;color:var(--muted);margin-left:auto}
+main{padding:26px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;transition:.15s}
+.card:hover{transform:translateY(-3px);border-color:#3d4d3f}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card h3{font-size:19px;line-height:1.25}
+.region{flex-shrink:0;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+.r-rs{background:#20301f;color:#a9e88c;border:1px solid #35492f}
+.r-br{background:#1f2a30;color:#8ecae6;border:1px solid #2e4149}
+.r-int{background:#33231a;color:#f4b26a;border:1px solid #4d3a28}
+.origin{font-size:13px;color:var(--muted)}
+.badge-row{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font-size:11px;font-weight:600;border-radius:6px;padding:3px 8px}
+.b-edital{background:#2b2413;color:#e8c56a;border:1px solid #4d3f1e}
+.b-circula{background:#251326;color:#df9fe8;border:1px solid #42204a}
+.b-somdors{background:#132625;color:#7fe0d0;border:1px solid #1e3f3c}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.bio{font-size:14px;color:#cfd8cc}
+.hits{background:var(--surface2);border:1px dashed #3a473b;border-radius:12px;padding:12px 14px}
+.hits-label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent2);font-weight:700}
+.hits ul{list-style:none;margin-top:6px}
+.hits li{padding:3px 0;font-size:14px}
+.hits li::before{content:'\25B8\00A0';color:var(--accent)}
+.hits a{color:var(--link);text-decoration:none}
+.hits a:hover{text-decoration:underline}
+.card-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.btn{display:inline-block;background:var(--accent);color:#0b0f0c;font-weight:700;font-size:13px;border-radius:10px;padding:9px 14px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.extra{font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.extra:hover{color:var(--text)}
+.co{font-size:12px;color:var(--muted);border-top:1px solid var(--border);padding-top:10px}
+#empty{display:none;text-align:center;color:var(--muted);padding:50px 0;font-size:15px}
+footer{border-top:1px solid var(--border);padding:28px 0 50px;color:var(--muted);font-size:13px}
+footer a{color:var(--link)}
+footer p{max-width:80ch;margin-bottom:8px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.count{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Morrostock 2026 · Reconstruir RS Parte II</span>
+    <h1>Guia de artistas para <em>escutar antes do festival</em></h1>
+    <div class="meta">
+      <span><b>10–13 de dezembro de 2026</b></span>
+      <span>Balneário Ouro Verde / Três Barras — Santa Maria, RS</span>
+      <span>Palcos: Pachamama Petrobras · Palco Pacal · Palco Lago</span>
+      <span>34 atrações · 4 internacionais · 12 pelo Edital de Bandas</span>
+    </div>
+    <p class="context">Há mais de duas décadas o Morrostock reúne música, convivência, arte e troca
+    em meio à Mata Atlântica. Esta edição, parte da reconstrução do RS após as enchentes de 2024, é
+    apresentada pelo Ministério da Cultura e Petrobras via Programa Rouanet Emergencial RS, e reúne
+    artistas escolhidos pelo democrático <strong>Edital de Bandas</strong>, pelo eixo
+    <strong>Som do RS</strong> e pela curadoria do festival. Programação completa e ingressos no
+    <a href="https://morrostock.com.br" target="_blank" rel="noopener">site oficial</a>.</p>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap toolbar-inner">
+    <input id="search" type="search" placeholder="Buscar artista, estilo ou cidade..." aria-label="Buscar artista">
+    <div class="chips" role="group" aria-label="Filtrar por origem">
+      <button class="chip active" data-chip="all">Todos</button>
+      <button class="chip" data-chip="rs">Rio Grande do Sul</button>
+      <button class="chip" data-chip="br">Brasil</button>
+      <button class="chip" data-chip="int">Internacional</button>
+      <button class="chip" data-chip="edital">Edital</button>
+    </div>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid">
+
+<article class="card" data-region="rs" data-badges="" data-search="ialode rio grande do sul samba reggae vozes femininas show especial que reune quatro vozes femininas potentes do sul: loma, glau barros, nina fola e marietti fialho. idealizado a partir da trajetoria de loma (contemplado pelo edital sedac 09/2020), o projeto atravessa samba, reggae e sons afro-brasileiros e tem registro ao vivo lancado em 2021.  valeria barcellos · renato borghetti">
+  <div class="card-top">
+    <h3>Ialodê</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">samba</span><span class="tag">reggae</span><span class="tag">vozes femininas</span></div>
+  <p class="bio">Show especial que reúne quatro vozes femininas potentes do Sul: Loma, Glau Barros, Nina Fola e Marietti Fialho. Idealizado a partir da trajetória de Loma (contemplado pelo Edital SEDAC 09/2020), o projeto atravessa samba, reggae e sons afro-brasileiros e tem registro ao vivo lançado em 2021.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/track/5KZTjY3X3nm4K0DDjj8Mk9" target="_blank" rel="noopener">Yalodê (Ao Vivo)</a></li><li><a href="https://open.spotify.com/search/Ialod%C3%AA%20Ziringuindim" target="_blank" rel="noopener">Ziringuindim (Ao Vivo)</a></li><li><a href="https://open.spotify.com/search/Ialod%C3%AA%20Quilombola" target="_blank" rel="noopener">Quilombola (Ao Vivo)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/track/5KZTjY3X3nm4K0DDjj8Mk9" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Valéria Barcellos · Renato Borghetti</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="valeria barcellos — missioneira rio grande do sul cancioneiro gaucho mpb interpretacao cantora, atriz, dj e ativista com 20 anos de carreira, traz ao morro o show &#x27;missioneira — classicos do cancioneiro gaucho&#x27;: releitura contemporanea de classicos regionais, com direcao musical de clarissa ferreira. alem do repertorio tradicional, assina composicoes autorais, como as do album &#x27;saraval&#x27; (2024).  ialode · renato borghetti">
+  <div class="card-top">
+    <h3>Valéria Barcellos — Missioneira</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">cancioneiro gaúcho</span><span class="tag">MPB</span><span class="tag">interpretação</span></div>
+  <p class="bio">Cantora, atriz, DJ e ativista com 20 anos de carreira, traz ao Morro o show &#x27;Missioneira — Clássicos do Cancioneiro Gaúcho&#x27;: releitura contemporânea de clássicos regionais, com direção musical de Clarissa Ferreira. Além do repertório tradicional, assina composições autorais, como as do álbum &#x27;Saraval&#x27; (2024).</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Val%C3%A9ria%20Barcellos%20Controversa" target="_blank" rel="noopener">Controversa</a></li><li><a href="https://open.spotify.com/search/Val%C3%A9ria%20Barcellos%20Del%C3%ADrio%20Geral" target="_blank" rel="noopener">Delírio Geral</a></li><li><a href="https://open.spotify.com/search/Val%C3%A9ria%20Barcellos%20Espumas%20ao%20Vento" target="_blank" rel="noopener">Espumas ao Vento</a></li><li><a href="https://open.spotify.com/search/Val%C3%A9ria%20Barcellos%20Geni%20e%20o%20Zepelim" target="_blank" rel="noopener">Geni e o Zepelim (versão)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/1vDWyRL0z85UfQtMWnXjQ2" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Ialodê · Renato Borghetti</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="renato borghetti porto alegre / rs gaita-ponto instrumental raiz + fusao virtuose da gaita-ponto (gaita de botoes) e um dos nomes mais celebres da musica gaucha, traduz o som das missoes e do pampa em fusoes com jazz e musica do mundo. cabeca de linha desta edicao do morrostock.  ialode · valeria barcellos">
+  <div class="card-top">
+    <h3>Renato Borghetti</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">gaita-ponto</span><span class="tag">instrumental</span><span class="tag">raiz + fusão</span></div>
+  <p class="bio">Virtuose da gaita-ponto (gaita de botões) e um dos nomes mais célebres da música gaúcha, traduz o som das missões e do pampa em fusões com jazz e música do mundo. Cabeça de linha desta edição do Morrostock.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Renato%20Borghetti%20Milonga%20para%20as%20Miss%C3%B5es" target="_blank" rel="noopener">Milonga para as Missões</a></li><li><a href="https://open.spotify.com/search/Renato%20Borghetti%20Llegada" target="_blank" rel="noopener">Llegada</a></li><li><a href="https://open.spotify.com/search/Renato%20Borghetti%20Redomona" target="_blank" rel="noopener">Redomona</a></li><li><a href="https://open.spotify.com/search/Renato%20Borghetti%20Kilometro%2011" target="_blank" rel="noopener">Kilômetro 11</a></li><li><a href="https://open.spotify.com/search/Renato%20Borghetti%20Bailinho%20na%20Capela" target="_blank" rel="noopener">Bailinho na Capela</a></li><li><a href="https://open.spotify.com/search/Zudizilla%20Quintana%20Renato%20Borghetti" target="_blank" rel="noopener">Quintana (com Zudizilla)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Renato%20Borghetti" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Ialodê · Valéria Barcellos</p>
+</article>
+
+<article class="card" data-region="br" data-badges="" data-search="camomila cha brasil cantos sagrados mantras meditacao banda de cantos sagrados, mantras e musicas de paz, idealizada por juliana furtado e camila pedrassoli, que une musica, poesia e meditacao. um dos momentos mais contemplativos do line-up — com mais de 2 milhoes de plays na faixa &#x27;vou banindo&#x27;.  da guedes · zudizilla">
+  <div class="card-top">
+    <h3>Camomila Chá</h3>
+    <span class="region r-br">Brasil</span>
+  </div>
+  <p class="origin">Brasil</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">cantos sagrados</span><span class="tag">mantras</span><span class="tag">meditação</span></div>
+  <p class="bio">Banda de cantos sagrados, mantras e músicas de paz, idealizada por Juliana Furtado e Camila Pedrassoli, que une música, poesia e meditação. Um dos momentos mais contemplativos do line-up — com mais de 2 milhões de plays na faixa &#x27;Vou Banindo&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Camomila%20Ch%C3%A1%20Vou%20Banindo" target="_blank" rel="noopener">Vou Banindo (Transmutando)</a></li><li><a href="https://open.spotify.com/search/Camomila%20Ch%C3%A1%20Rezo%20do%20Fogo" target="_blank" rel="noopener">Rezo do Fogo (Ao Vivo)</a></li><li><a href="https://open.spotify.com/search/Camomila%20Ch%C3%A1%20Guerreiro%20da%20Paz" target="_blank" rel="noopener">Guerreiro da Paz — Eu Chamo a Força (Ao Vivo)</a></li><li><a href="https://open.spotify.com/search/Camomila%20Ch%C3%A1%20Venha%20Como%20Voc%C3%AA%20%C3%89" target="_blank" rel="noopener">Álbum: Venha Como Você É</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/6KiGSiuoS8WbCBPrnd4HTQ" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://www.camomilacha.com" target="_blank" rel="noopener">Site oficial</a>
+  </div>
+  <p class="co">Divide o line-up com: Da Guedes · Zudizilla</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="da guedes porto alegre / rs rap hip hop formado em 1993, e um dos pioneiros do hip hop gaucho e tratado como patrimonio cultural do estado, com mais de 30 anos de estrada. gravou dvd acustico no bar opiniao e segue ativo na cena.  camomila cha · zudizilla">
+  <div class="card-top">
+    <h3>Da Guedes</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">rap</span><span class="tag">hip hop</span></div>
+  <p class="bio">Formado em 1993, é um dos pioneiros do hip hop gaúcho e tratado como patrimônio cultural do Estado, com mais de 30 anos de estrada. Gravou DVD acústico no Bar Opinião e segue ativo na cena.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Da%20Guedes%20Bem%20Nessa" target="_blank" rel="noopener">Bem Nessa (álb. &#x27;Morro Seco Mas Não Me Entrego&#x27;, 2002)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/0s5lCQo326H7PV2G0xJCD9" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://www.youtube.com/watch?v=enUaezhTLRw" target="_blank" rel="noopener">Acústico (DVD completo, YouTube)</a>
+  </div>
+  <p class="co">Divide o line-up com: Camomila Chá · Zudizilla</p>
+</article>
+
+<article class="card" data-region="br" data-badges="" data-search="zudizilla brasil rap hip hop experimentacao mc com obra extensa — mais de 130 musicas catalogadas no genius — transitando entre o rap e experimentacoes de generos, com colaboracoes que vao de luedji luna a renato borghetti. aposte na faixa com o mestre da gaita para entrar no clima do festival.  camomila cha · da guedes">
+  <div class="card-top">
+    <h3>Zudizilla</h3>
+    <span class="region r-br">Brasil</span>
+  </div>
+  <p class="origin">Brasil</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">rap</span><span class="tag">hip hop</span><span class="tag">experimentação</span></div>
+  <p class="bio">MC com obra extensa — mais de 130 músicas catalogadas no Genius — transitando entre o rap e experimentações de gêneros, com colaborações que vão de Luedji Luna a Renato Borghetti. Aposte na faixa com o mestre da gaita para entrar no clima do festival.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Zudizilla%20Um%20Acorde" target="_blank" rel="noopener">Um Acorde</a></li><li><a href="https://open.spotify.com/search/Zudizilla%20Fa%C3%A7a%20a%20Coisa%20Certa" target="_blank" rel="noopener">Faça a Coisa Certa</a></li><li><a href="https://open.spotify.com/search/Zudizilla%20Sonhos%20Imperiais" target="_blank" rel="noopener">SONHOS IMPERIAIS</a></li><li><a href="https://open.spotify.com/search/Zudizilla%20Quintana%20Renato%20Borghetti" target="_blank" rel="noopener">Quintana (feat. Renato Borghetti)</a></li><li><a href="https://open.spotify.com/search/Zudizilla%20Um%20Mar%20Pra%20Cada%20Um" target="_blank" rel="noopener">Álbum: Um Mar Pra Cada Um</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Camomila Chá · Da Guedes</p>
+</article>
+
+<article class="card" data-region="br" data-badges="" data-search="djuena tikuna amazonas (am) voz indigena povo tikuna floresta cantora indigena do povo tikuna, canta em sua lingua materna e leva cantos, sonos e territorio amazonico aos palcos do pais. uma das vozes indigenas da programacao deste morrostock.  raidol · juan marino">
+  <div class="card-top">
+    <h3>Djuena Tikuna</h3>
+    <span class="region r-br">Brasil</span>
+  </div>
+  <p class="origin">Amazonas (AM)</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">voz indígena</span><span class="tag">povo Tikuna</span><span class="tag">floresta</span></div>
+  <p class="bio">Cantora indígena do povo Tikuna, canta em sua língua materna e leva cantos, sonos e território amazônico aos palcos do país. Uma das vozes indígenas da programação deste Morrostock.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Djuena%20Tikuna%20Maraka%27anand%C3%AA" target="_blank" rel="noopener">Maraka&#x27;anandê</a></li><li><a href="https://open.spotify.com/search/Djuena%20Tikuna%20R%C3%BC%20Ta%20Taetchigu%C3%BC" target="_blank" rel="noopener">Rü Ta Taetchiguü (Não Vamos Desaparecer)</a></li><li><a href="https://open.spotify.com/search/Djuena%20Tikuna%20Eware" target="_blank" rel="noopener">Eware — Território Sagrado</a></li><li><a href="https://open.spotify.com/search/Djuena%20Tikuna%20Maiy%C3%BC%20W%C3%BCigu%C3%BC" target="_blank" rel="noopener">Maiyü Wüiguü — Somos Parentes</a></li><li><a href="https://open.spotify.com/search/Djuena%20Tikuna%20Murukututus" target="_blank" rel="noopener">Murukututus (Coleção Sonora Brasil, 2022)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/4ZpKlWQoad555XQicUy5wb" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Raidol · Juan Mariño</p>
+</article>
+
+<article class="card" data-region="br" data-badges="" data-search="raidol belem / pa pop amazonico brega melody artista trans amazonida de belem, mistura pop, brega e melody com poetica de resistencia. lancou o ep &#x27;todas as mensagens que nunca te enviei&#x27; (com participacoes de maderito fora do normal, rebeca lindsay e lue) e estourou com o clipe de &#x27;carnaval&#x27;.  djuena tikuna · juan marino">
+  <div class="card-top">
+    <h3>Raidol</h3>
+    <span class="region r-br">Brasil</span>
+  </div>
+  <p class="origin">Belém / PA</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">pop amazônico</span><span class="tag">brega</span><span class="tag">melody</span></div>
+  <p class="bio">Artista trans amazônida de Belém, mistura pop, brega e melody com poética de resistência. Lançou o EP &#x27;Todas as Mensagens que Nunca te Enviei&#x27; (com participações de Maderito Fora do Normal, Rebeca Lindsay e Luê) e estourou com o clipe de &#x27;Carnaval&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Raidol%20Carnaval" target="_blank" rel="noopener">Carnaval</a></li><li><a href="https://open.spotify.com/search/Raidol%20Me%20Assiste" target="_blank" rel="noopener">Me Assiste</a></li><li><a href="https://open.spotify.com/search/Raidol%20Outra%20Vez" target="_blank" rel="noopener">Outra Vez</a></li><li><a href="https://open.spotify.com/search/Raidol%20Todas%20as%20Mensagens%20que%20Nunca%20te%20Enviei" target="_blank" rel="noopener">EP: Todas as Mensagens que Nunca te Enviei</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Raidol" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Djuena Tikuna · Juan Mariño</p>
+</article>
+
+<article class="card" data-region="int" data-badges="" data-search="juan marino canelones / uruguai cantautor rock uruguaio fusao latina cantautor uruguaio e ex-fundador da banda emision (2011–2021), em carreira solo desde 2021, com dois albuns e apresentacoes por brasil, argentina e uruguai — um dos quatro representantes internacionais da musica latina do festival.  djuena tikuna · raidol">
+  <div class="card-top">
+    <h3>Juan Mariño</h3>
+    <span class="region r-int">Internacional</span>
+  </div>
+  <p class="origin">Canelones / Uruguai</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">cantautor</span><span class="tag">rock uruguaio</span><span class="tag">fusão latina</span></div>
+  <p class="bio">Cantautor uruguaio e ex-fundador da banda Emisión (2011–2021), em carreira solo desde 2021, com dois álbuns e apresentações por Brasil, Argentina e Uruguai — um dos quatro representantes internacionais da música latina do festival.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Juan%20Mari%C3%B1o%20La%20Rebeli%C3%B3n%20de%20los%20Picaflores" target="_blank" rel="noopener">Álbum: La Rebelión de los Picaflores (2022)</a></li><li><a href="https://open.spotify.com/search/Juan%20Mari%C3%B1o%20Desempoderando%20las%20Cabras" target="_blank" rel="noopener">Álbum: Desempoderando las Cabras</a></li><li><a href="https://open.spotify.com/search/Juan%20Mari%C3%B1o%20Cabras%20Entre%20Amigos" target="_blank" rel="noopener">EP: Cabras Entre Amigos Vol. 1</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/71VT7j6oDHDALy7IWObUVF" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Djuena Tikuna · Raidol</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="identidade porto alegre / rs rock gaucho banda de rock gaucho com quase 20 anos de estrada, de volta aos palcos em 2025 apos oito anos de hiato — o show de reencontro em porto alegre entrou para a historia da cena. tem single novo no repertorio, &#x27;ilegal&#x27;.  gabi lamas · pata de elefante">
+  <div class="card-top">
+    <h3>Identidade</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">rock gaúcho</span></div>
+  <p class="bio">Banda de rock gaúcho com quase 20 anos de estrada, de volta aos palcos em 2025 após oito anos de hiato — o show de reencontro em Porto Alegre entrou para a história da cena. Tem single novo no repertório, &#x27;Ilegal&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Identidade%20Ilegal%20banda%20ga%C3%BAcha" target="_blank" rel="noopener">Ilegal (single novo)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Identidade" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Gabi Lamas · Pata de Elefante</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="somdors" data-search="gabi lamas gaucha, radicada em brasilia cantautora performance multiarte cantora, compositora, atriz e diretora de cinema que faz da performance elemento central da arte. lancou o primeiro disco, &#x27;bibelo&#x27; (2025), e o single &#x27;som do rs: ter onde pousar&#x27;. eixo som do rs identidade · pata de elefante">
+  <div class="card-top">
+    <h3>Gabi Lamas</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Gaúcha, radicada em Brasília</p>
+  <div class="badge-row"><span class="badge b-somdors">Eixo Som do RS</span></div>
+  <div class="tags"><span class="tag">cantautora</span><span class="tag">performance</span><span class="tag">multiarte</span></div>
+  <p class="bio">Cantora, compositora, atriz e diretora de cinema que faz da performance elemento central da arte. Lançou o primeiro disco, &#x27;Bibelô&#x27; (2025), e o single &#x27;Som do RS: Ter Onde Pousar&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Gabi%20Lamas%20Bibel%C3%B4" target="_blank" rel="noopener">Álbum: Bibelô (2025)</a></li><li><a href="https://open.spotify.com/search/Gabi%20Lamas%20Chamada%20da%20R%C3%A1dio" target="_blank" rel="noopener">Chamada da Rádio (feat. Zé da Rádio)</a></li><li><a href="https://open.spotify.com/search/Gabi%20Lamas%20Saudade" target="_blank" rel="noopener">Saudade</a></li><li><a href="https://open.spotify.com/search/Gabi%20Lamas%20Ter%20Onde%20Pousar" target="_blank" rel="noopener">Som do RS: Ter Onde Pousar</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/6OUv3rbtfszx4e53MRYCGJ" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Identidade · Pata de Elefante</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="pata de elefante porto alegre / rs rock instrumental uma das bandas de rock instrumental mais longevas do rs — ativa desde 2002, com 20 anos de carreira e projetos que vao do disco ao cinema, como a trilha ao vivo para o classico expressionista &#x27;o gabinete do dr. caligari&#x27;. edital de bandas identidade · gabi lamas">
+  <div class="card-top">
+    <h3>Pata de Elefante</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">rock instrumental</span></div>
+  <p class="bio">Uma das bandas de rock instrumental mais longevas do RS — ativa desde 2002, com 20 anos de carreira e projetos que vão do disco ao cinema, como a trilha ao vivo para o clássico expressionista &#x27;O Gabinete do Dr. Caligari&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Pata%20de%20Elefante%20Pata%20de%20Elefante" target="_blank" rel="noopener">Álbum: Pata de Elefante (2004)</a></li><li><a href="https://open.spotify.com/search/Pata%20de%20Elefante%20Na%20Cidade" target="_blank" rel="noopener">Álbum: Na Cidade (2010)</a></li><li><a href="https://open.spotify.com/search/Pata%20de%20Elefante%20Emaranhados%20em%20Gambiarras" target="_blank" rel="noopener">Álbum: Emaranhados em Gambiarras Mal-Ajustadas (2025)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/5o8AxHG7NYWF6nVAiKjSfu" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Identidade · Gabi Lamas</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="quem e voce, alice? porto alegre / rs indie rock trio porto-alegrense autoproclamado &#x27;rock triste&#x27;, formado por conrad (voz e bateria), milena (voz e guitarra) e pires (baixo e voz), com quase 38 mil ouvintes mensais no spotify e novo album em producao. edital de bandas batuca na bituca">
+  <div class="card-top">
+    <h3>Quem é Você, Alice?</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">indie</span><span class="tag">rock</span></div>
+  <p class="bio">Trio porto-alegrense autoproclamado &#x27;rock triste&#x27;, formado por Conrad (voz e bateria), Milena (voz e guitarra) e Pires (baixo e voz), com quase 38 mil ouvintes mensais no Spotify e novo álbum em produção.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Quem%20%C3%A9%20Voc%C3%AA%20Alice%20Carolina" target="_blank" rel="noopener">Carolina</a></li><li><a href="https://open.spotify.com/search/Quem%20%C3%A9%20Voc%C3%AA%20Alice%20Godzillas" target="_blank" rel="noopener">Godzillas</a></li><li><a href="https://open.spotify.com/search/Quem%20%C3%A9%20Voc%C3%AA%20Alice%20se%20eu%20ver%20meu%20fim" target="_blank" rel="noopener">se eu ver meu fim</a></li><li><a href="https://open.spotify.com/search/Quem%20%C3%A9%20Voc%C3%AA%20Alice%20Acidentes" target="_blank" rel="noopener">EP: Acidentes</a></li><li><a href="https://open.spotify.com/search/Quem%20%C3%A9%20Voc%C3%AA%20Alice%20Qual%20Vai%20Se%20Alice" target="_blank" rel="noopener">EP: Qual Vai Se Alice? (2020)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/7KtRnMzllYYK67K4o3yjkV" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Batuca na Bituca</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="somdors" data-search="batuca na bituca vale do paranhana / rs rock alternativo banda de rock alternativo do vale do paranhana, interior do rs, com oito anos de estrada, misturando elementos do rock a ritmos brasileiros — e exaltando as origens em musicas como &#x27;tapes&#x27;. eixo som do rs quem e voce, alice?">
+  <div class="card-top">
+    <h3>Batuca na Bituca</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Vale do Paranhana / RS</p>
+  <div class="badge-row"><span class="badge b-somdors">Eixo Som do RS</span></div>
+  <div class="tags"><span class="tag">rock alternativo</span></div>
+  <p class="bio">Banda de rock alternativo do Vale do Paranhana, interior do RS, com oito anos de estrada, misturando elementos do rock a ritmos brasileiros — e exaltando as origens em músicas como &#x27;Tapes&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Batuca%20na%20Bituca%20Tapes" target="_blank" rel="noopener">Tapes</a></li><li><a href="https://open.spotify.com/search/Batuca%20na%20Bituca%20Samba%20da%20Euforia" target="_blank" rel="noopener">Samba da Euforia</a></li><li><a href="https://open.spotify.com/search/Batuca%20na%20Bituca%20Al%C3%A9m%20do%20Eu" target="_blank" rel="noopener">Além do Eu</a></li><li><a href="https://open.spotify.com/search/Batuca%20na%20Bituca%20Luzes%20da%20Cidade" target="_blank" rel="noopener">Luzes da Cidade (2025)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/5x4cuGB7eywTaWrWNztf5I" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Quem é Você, Alice?</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="marietti fialho e os viajantes na terra feat. paulo dionisio rio grande do sul reggae mpb groove reggae dancante com mpb e groove, liderado por marietti fialho — tambem uma das quatro vozes do ialode. no morro, o grupo recebe a participacao especial do veterano paulo dionisio, num encontro de geracoes do reggae gaucho.  paulo dionisio">
+  <div class="card-top">
+    <h3>Marietti Fialho e Os Viajantes na Terra feat. Paulo Dionísio</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">reggae</span><span class="tag">MPB</span><span class="tag">groove</span></div>
+  <p class="bio">Reggae dançante com MPB e groove, liderado por Marietti Fialho — também uma das quatro vozes do Ialodê. No Morro, o grupo recebe a participação especial do veterano Paulo Dionísio, num encontro de gerações do reggae gaúcho.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Marietti%20Fialho%20Os%20Viajantes%20na%20Terra" target="_blank" rel="noopener">Viajei Cara (versão)</a></li><li><a href="https://open.spotify.com/track/5KZTjY3X3nm4K0DDjj8Mk9" target="_blank" rel="noopener">Yalodê (Ao Vivo) — com as vozes do Ialodê</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Marietti%20Fialho%20e%20Os%20Viajantes%20na%20Terra%20feat.%20Paulo%20Dion%C3%ADsio" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Paulo Dionísio</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="paulo dionisio porto alegre / rs reggae raiz cantor e compositor porto-alegrense com mais de 30 anos de carreira, uma das referencias do reggae gaucho desde o fim dos anos 1980, engajado em movimentos populares e culturais da periferia.  marietti fialho e os viajantes na terra">
+  <div class="card-top">
+    <h3>Paulo Dionísio</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">reggae</span><span class="tag">raiz</span></div>
+  <p class="bio">Cantor e compositor porto-alegrense com mais de 30 anos de carreira, uma das referências do reggae gaúcho desde o fim dos anos 1980, engajado em movimentos populares e culturais da periferia.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Paulo%20Dion%C3%ADsio%20Forasteiro" target="_blank" rel="noopener">Forasteiro</a></li><li><a href="https://open.spotify.com/search/Paulo%20Dion%C3%ADsio%20Isso%20%C3%89%20o%20Que%20Eu%20Sou" target="_blank" rel="noopener">Isso É o Que Eu Sou</a></li><li><a href="https://open.spotify.com/search/Paulo%20Dion%C3%ADsio%20N%C3%A3o%20Vou%20Me%20Conformar" target="_blank" rel="noopener">Não Vou Me Conformar</a></li><li><a href="https://open.spotify.com/search/Paulo%20Dion%C3%ADsio%20Homem%20Rasta" target="_blank" rel="noopener">Homem Rasta (ao vivo no Estúdio Showlivre)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/2yA2ENYD6IQ6eKmf78Ym0r" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Marietti Fialho e Os Viajantes na Terra</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="jalile e camila balbueno rio grande do sul autoral intimista duo de shows romanticos e intimos — &#x27;uma noite com dois shows&#x27; — que transforma saudade em cancao. selecionados para o morrostock pelo edital de bandas. edital de bandas vagnotreta · pepa diaz">
+  <div class="card-top">
+    <h3>Jalile e Camila Balbueno</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">autoral</span><span class="tag">intimista</span></div>
+  <p class="bio">Duo de shows românticos e íntimos — &#x27;uma noite com dois shows&#x27; — que transforma saudade em canção. Selecionados para o Morrostock pelo Edital de Bandas.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Jalile%20Gostosa%20Demais" target="_blank" rel="noopener">Gostosa Demais (Jalile)</a></li><li><a href="https://open.spotify.com/search/Camila%20Balbueno%20Teu%20Nome%20%C3%89%20Saudade" target="_blank" rel="noopener">Teu Nome É (Saudade)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Jalile%20e%20Camila%20Balbueno" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Vagnotreta · Pepa Diaz</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="vagnotreta rio grande do sul soul funk black music cantora de soul, funk e black music autorais, conhecida pelos shows-homenagem ao legado de tim maia (e a djavan) que atravessam o interior do rs pelo sesc. edital de bandas jalile e camila balbueno · pepa diaz">
+  <div class="card-top">
+    <h3>Vagnotreta</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">soul</span><span class="tag">funk</span><span class="tag">black music</span></div>
+  <p class="bio">Cantora de soul, funk e black music autorais, conhecida pelos shows-homenagem ao legado de Tim Maia (e a DJavan) que atravessam o interior do RS pelo SESC.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Vagnotreta%20Ela%20Disse" target="_blank" rel="noopener">Ela Disse</a></li><li><a href="https://open.spotify.com/search/Vagnotreta%20Contram%C3%A3o%20do%20Amor" target="_blank" rel="noopener">Contramão do Amor</a></li><li><a href="https://open.spotify.com/search/Vagnotreta%20Menina" target="_blank" rel="noopener">Menina</a></li><li><a href="https://open.spotify.com/search/Vagnotreta%20Quero%20Estar" target="_blank" rel="noopener">Quero Estar</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/08U0sEGmglCVQKl5Ap5QMn" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Jalile e Camila Balbueno · Pepa Diaz</p>
+</article>
+
+<article class="card" data-region="int" data-badges="" data-search="pepa diaz patagonia / argentina cantautora fusao latino-americana cantautora da patagonia argentina, de estilos multiplos, com mais de 16 anos de estrada e apresentacoes na argentina, no chile e no uruguai. no projeto pepa diaz y las crisalidas, transforma paisagens em cancao.  jalile e camila balbueno · vagnotreta">
+  <div class="card-top">
+    <h3>Pepa Diaz</h3>
+    <span class="region r-int">Internacional</span>
+  </div>
+  <p class="origin">Patagônia / Argentina</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">cantautora</span><span class="tag">fusão latino-americana</span></div>
+  <p class="bio">Cantautora da Patagônia argentina, de estilos múltiplos, com mais de 16 anos de estrada e apresentações na Argentina, no Chile e no Uruguai. No projeto Pepa Díaz y Las Crisálidas, transforma paisagens em canção.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Pepa%20Diaz%20Encontrar%20la%20Paz" target="_blank" rel="noopener">Encontrar la Paz</a></li><li><a href="https://open.spotify.com/search/Pepa%20Diaz%20Viajes%20y%20Distancias" target="_blank" rel="noopener">Viajes y Distancias</a></li><li><a href="https://open.spotify.com/search/Pepa%20Diaz%20Ciclo%20del%20Agua" target="_blank" rel="noopener">Ciclo del Agua</a></li><li><a href="https://open.spotify.com/search/Pepa%20Diaz%20Naufrago" target="_blank" rel="noopener">Naufrago</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/5Cz29Ubv28mom9eu1AkdaX" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Jalile e Camila Balbueno · Vagnotreta</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="emely polli caxias do sul / rs pop autoral cantora e compositora caxiense que transforma palavras, melodias e sentimentos em pop direto ao ponto, com shows como &#x27;em pedacos&#x27; e discos lancados em ritmo acelerado. edital de bandas amanda gabana · sandia">
+  <div class="card-top">
+    <h3>Emely Polli</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Caxias do Sul / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">pop autoral</span></div>
+  <p class="bio">Cantora e compositora caxiense que transforma palavras, melodias e sentimentos em pop direto ao ponto, com shows como &#x27;Em Pedaços&#x27; e discos lançados em ritmo acelerado.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Emely%20Polli%20Vinte%20e%20Poucos%20Anos" target="_blank" rel="noopener">Vinte e Poucos Anos</a></li><li><a href="https://open.spotify.com/search/Emely%20Polli%20Bateu%20a%20Bad" target="_blank" rel="noopener">Bateu a Bad</a></li><li><a href="https://open.spotify.com/search/Emely%20Polli%20Terapia" target="_blank" rel="noopener">Terapia</a></li><li><a href="https://open.spotify.com/search/Emely%20Polli%20Novela" target="_blank" rel="noopener">Novela</a></li><li><a href="https://open.spotify.com/search/Emely%20Polli%20Peda%C3%A7os" target="_blank" rel="noopener">EP: Pedaços (2025)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/2E0rU8wOHXPqkuBJWE9HSm" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Amanda Gabana · Sandía</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="amanda gabana rio grande do sul pop autoral danca cantora, compositora e &#x27;arteira&#x27; gaucha que comecou a carreira na pandemia, com o single &#x27;espelho&#x27; em colaboracao com clarice nilles. em 2026 lancou o album dancante &#x27;me chama pra dancar&#x27;, com participacao de raidol — outra atracao do morro. edital de bandas emely polli · sandia">
+  <div class="card-top">
+    <h3>Amanda Gabana</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">pop autoral</span><span class="tag">dança</span></div>
+  <p class="bio">Cantora, compositora e &#x27;arteira&#x27; gaúcha que começou a carreira na pandemia, com o single &#x27;Espelho&#x27; em colaboração com Clarice Nilles. Em 2026 lançou o álbum dançante &#x27;Me Chama Pra Dançar&#x27;, com participação de Raidol — outra atração do Morro.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Amanda%20Gabana%20Me%20Chama%20Pra%20Dan%C3%A7ar" target="_blank" rel="noopener">Me Chama Pra Dançar (álbum, 2026)</a></li><li><a href="https://open.spotify.com/search/Amanda%20Gabana%20Espelho" target="_blank" rel="noopener">Espelho (feat. Clarice Nilles)</a></li><li><a href="https://open.spotify.com/search/Amanda%20Gabana%20Continente" target="_blank" rel="noopener">Continente (2026)</a></li><li><a href="https://open.spotify.com/search/Amanda%20Gabana%20Onde%20Est%C3%A1%20Voc%C3%AA" target="_blank" rel="noopener">Onde Está Você? (2023)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Amanda%20Gabana" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Emely Polli · Sandía</p>
+</article>
+
+<article class="card" data-region="int" data-badges="" data-search="sandia paraguai duo autoral musica latina duo paraguaio formado por belen pinto e wilson santos que, apos uma longa exploracao sonora, lancou cancoes autorais em espanhol. um dos quatro representantes internacionais da musica latina do festival.  emely polli · amanda gabana">
+  <div class="card-top">
+    <h3>Sandía</h3>
+    <span class="region r-int">Internacional</span>
+  </div>
+  <p class="origin">Paraguai</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">dúo autoral</span><span class="tag">música latina</span></div>
+  <p class="bio">Dúo paraguaio formado por Belén Pinto e Wilson Santos que, após uma longa exploração sonora, lançou canções autorais em espanhol. Um dos quatro representantes internacionais da música latina do festival.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/SAND%C3%8DA%20Sabor%20sand%C3%ADa" target="_blank" rel="noopener">Sabor Sandía</a></li><li><a href="https://open.spotify.com/search/SAND%C3%8DA%20Que%20nos%20queda" target="_blank" rel="noopener">Que Nos Queda</a></li><li><a href="https://open.spotify.com/search/SAND%C3%8DA%20Sand%C3%ADa%20paraguay" target="_blank" rel="noopener">Sandía</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/6GcjX1PQiXODX9Br6NobYD" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Emely Polli · Amanda Gabana</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="tum toin foin banda de camara rio grande do sul instrumental camara contacao de historias nascida em 2018 e ja com cerca de 60 apresentacoes, a &#x27;banda de camara&#x27; se define como um grupo de contacao de estorias instrumentais — e ja dividiu o palco com a orquestra do theatro sao pedro regida por evandro matte.  entre rulos">
+  <div class="card-top">
+    <h3>Tum Toin Foin Banda de Câmara</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">instrumental</span><span class="tag">câmara</span><span class="tag">contação de histórias</span></div>
+  <p class="bio">Nascida em 2018 e já com cerca de 60 apresentações, a &#x27;banda de câmara&#x27; se define como um grupo de contação de estórias instrumentais — e já dividiu o palco com a orquestra do Theatro São Pedro regida por Evandro Matté.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Tum%20Toin%20Foin%20Zoika" target="_blank" rel="noopener">Zoika (EP &#x27;TUM&#x27;)</a></li><li><a href="https://open.spotify.com/search/Tum%20Toin%20Foin%20Radar" target="_blank" rel="noopener">Radar (EP &#x27;TUM&#x27;)</a></li><li><a href="https://open.spotify.com/search/Tum%20Toin%20Foin%20Chamamonga" target="_blank" rel="noopener">Chamonga (EP &#x27;TUM&#x27;)</a></li><li><a href="https://open.spotify.com/search/Tum%20Toin%20Foin%20Boogie%20do%20Louco" target="_blank" rel="noopener">Boogie do Louco (EP &#x27;TUM&#x27;)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Tum%20Toin%20Foin%20Banda%20de%20C%C3%A2mara" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Entre Rulos</p>
+</article>
+
+<article class="card" data-region="int" data-badges="" data-search="entre rulos valdivia / chile prog psicodelia banda chileno-argentina criada pelo musico david urra em valdivia, no sul do chile. o progressivo e a raiz principal das composicoes, acompanhando a percepcao a partir da psicodelia — uma viagem sonora sem fronteiras.  tum toin foin banda de camara">
+  <div class="card-top">
+    <h3>Entre Rulos</h3>
+    <span class="region r-int">Internacional</span>
+  </div>
+  <p class="origin">Valdivia / Chile</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">prog</span><span class="tag">psicodelia</span></div>
+  <p class="bio">Banda chileno-argentina criada pelo músico David Urra em Valdivia, no sul do Chile. O progressivo é a raiz principal das composições, acompanhando a percepção a partir da psicodelia — uma viagem sonora sem fronteiras.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Entre%20Rulos%20Tac%C3%A1n" target="_blank" rel="noopener">Tacán</a></li><li><a href="https://open.spotify.com/search/Entre%20Rulos%20Quercus%20Ilex" target="_blank" rel="noopener">Quercus Ilex</a></li><li><a href="https://open.spotify.com/search/Entre%20Rulos%20Mundo%20Croma" target="_blank" rel="noopener">Mundo Croma</a></li><li><a href="https://open.spotify.com/search/Entre%20Rulos%20Falucho" target="_blank" rel="noopener">Falucho</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/24xeuYSWEZd6VC49ZLWor4" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Tum Toin Foin Banda de Câmara</p>
+</article>
+
+<article class="card" data-region="br" data-badges="" data-search="asfixia social sao paulo / sp punk rock rap hardcore ska nascida no coracao da cena underground paulistana, e mais que uma banda — um movimento que mistura punk rock, rap, hardcore e ska/reggae. em 2026, segue em turne europeia.  quarto sensorial">
+  <div class="card-top">
+    <h3>Asfixia Social</h3>
+    <span class="region r-br">Brasil</span>
+  </div>
+  <p class="origin">São Paulo / SP</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">punk rock</span><span class="tag">rap</span><span class="tag">hardcore</span><span class="tag">ska</span></div>
+  <p class="bio">Nascida no coração da cena underground paulistana, é mais que uma banda — um movimento que mistura punk rock, rap, hardcore e ska/reggae. Em 2026, segue em turnê europeia.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Asfixia%20Social%20Capoeira%20Hardcore" target="_blank" rel="noopener">Capoeira Hardcore</a></li><li><a href="https://open.spotify.com/search/Asfixia%20Social%20Bai%C3%A3o%20de%20Dois" target="_blank" rel="noopener">Baião de Dois</a></li><li><a href="https://open.spotify.com/search/Asfixia%20Social%20Capoeira%20Karat%C3%AA" target="_blank" rel="noopener">Capoeira-Karatê</a></li><li><a href="https://open.spotify.com/search/Asfixia%20Social%20Odisseia%20das%20Flores" target="_blank" rel="noopener">Odisseia das Flores</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/3D5iEaLXVoffb6FoAkGtu0" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://www.asfixiasocial.com" target="_blank" rel="noopener">Site oficial</a>
+  </div>
+  <p class="co">Divide o line-up com: Quarto Sensorial</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="quarto sensorial porto alegre / rs instrumental jazz rock trio instrumental porto-alegrense fiel, desde 2007, a ideia de uma musica instrumental que transcende estilos: do jazz rock a musica brasileira e africana. depois de cinco anos de quase silencio, lancou o album &#x27;escapista&#x27;. edital de bandas asfixia social">
+  <div class="card-top">
+    <h3>Quarto Sensorial</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">instrumental</span><span class="tag">jazz rock</span></div>
+  <p class="bio">Trio instrumental porto-alegrense fiel, desde 2007, à ideia de uma música instrumental que transcende estilos: do jazz rock à música brasileira e africana. Depois de cinco anos de quase silêncio, lançou o álbum &#x27;Escapista&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Quarto%20Sensorial%20Halteroniilismo" target="_blank" rel="noopener">Halteroniilismo</a></li><li><a href="https://open.spotify.com/search/Quarto%20Sensorial%20O%20Escapista" target="_blank" rel="noopener">O Escapista</a></li><li><a href="https://open.spotify.com/search/Quarto%20Sensorial%20Mugre" target="_blank" rel="noopener">Mugre</a></li><li><a href="https://open.spotify.com/search/Quarto%20Sensorial%20Escapista" target="_blank" rel="noopener">Álbum: Escapista (2019)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/7nQdFHndpx8Hi9shy4v2XW" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://quartosensorial.bandcamp.com/music" target="_blank" rel="noopener">Bandcamp</a>
+  </div>
+  <p class="co">Divide o line-up com: Asfixia Social</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="doce creolina rio grande do sul (entre sul e sampa) folk psicodelico projeto de &#x27;musica folclorica psicodelica&#x27; nascido na sombra umida das araucarias, entre o sul e sao paulo. depois de participar do projeto &#x27;arnaldo 7.8 — cancoes inesqueciveis revisitadas&#x27;, o duo consolidou formacao em banda. edital de bandas estacao balaiada">
+  <div class="card-top">
+    <h3>Doce Creolina</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul (entre Sul e Sampa)</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">folk psicodélico</span></div>
+  <p class="bio">Projeto de &#x27;música folclórica psicodélica&#x27; nascido na sombra úmida das araucárias, entre o Sul e São Paulo. Depois de participar do projeto &#x27;Arnaldo 7.8 — Canções Inesquecíveis Revisitadas&#x27;, o duo consolidou formação em banda.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Doce%20Creolina%20Primavera%20N%C3%A3o%20Vou%20Voltar" target="_blank" rel="noopener">Primavera (Não Vou Voltar)</a></li><li><a href="https://open.spotify.com/search/Doce%20Creolina%20O%20Vinho%20do%20Ver%C3%A3o" target="_blank" rel="noopener">O Vinho do Verão</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/3JiuxWRBPHqbdd3cCrtAbY" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Estação Balaiada</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="estacao balaiada rio grande do sul rock projeto coletivo projeto coletivo que reune bandas do rock gaucho — cat arcade, sul! e baracy e os miseraveis — em um encontro que celebra a diversidade e a forca do rock produzido no estado.  doce creolina">
+  <div class="card-top">
+    <h3>Estação Balaiada</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">rock</span><span class="tag">projeto coletivo</span></div>
+  <p class="bio">Projeto coletivo que reúne bandas do rock gaúcho — Cat Arcade, SUL! e Baracy e os Miseráveis — em um encontro que celebra a diversidade e a força do rock produzido no Estado.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Cat%20Arcade%20banda" target="_blank" rel="noopener">Cat Arcade</a></li><li><a href="https://open.spotify.com/search/Banda%20SUL%21%20RS" target="_blank" rel="noopener">SUL!</a></li><li><a href="https://open.spotify.com/search/Baracy%20e%20os%20Miser%C3%A1veis" target="_blank" rel="noopener">Baracy e os Miseráveis</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Esta%C3%A7%C3%A3o%20Balaiada" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Doce Creolina</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="la brasa lunera candombe porto alegre / rs candombe tambores afro-uruguaio comparsa de candombe afro-uruguaio de porto alegre — uma das tres ativas na cidade — que leva ancestralidade, danca e resistencia as ruas nos tambores das llamadas, como a &#x27;llamada de outono&#x27; que organiza. edital de bandas kika simone">
+  <div class="card-top">
+    <h3>La Brasa Lunera Candombe</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Porto Alegre / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">candombe</span><span class="tag">tambores</span><span class="tag">afro-uruguaio</span></div>
+  <p class="bio">Comparsa de candombe afro-uruguaio de Porto Alegre — uma das três ativas na cidade — que leva ancestralidade, dança e resistência às ruas nos tambores das llamadas, como a &#x27;Llamada de Outono&#x27; que organiza.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://soundcloud.com/la-brasa-lunera/tracks" target="_blank" rel="noopener">Domingo Chuvoso (SoundCloud)</a></li><li><a href="https://www.youtube.com/@labrasalunera" target="_blank" rel="noopener">Registros de llamadas (YouTube)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/La%20Brasa%20Lunera%20Candombe" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Kika Simone</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="kika simone bage / rs rock autoral guitarra produtora cantora, guitarrista e produtora bageense com trajetoria multifacetada que atravessa decadas e linguagens. depois de anos escrevendo musica para cinema e teatro, retoma o rock autoral com o primeiro album de cancoes proprias. edital de bandas la brasa lunera candombe">
+  <div class="card-top">
+    <h3>Kika Simone</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Bagé / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">rock autoral</span><span class="tag">guitarra</span><span class="tag">produtora</span></div>
+  <p class="bio">Cantora, guitarrista e produtora bageense com trajetória multifacetada que atravessa décadas e linguagens. Depois de anos escrevendo música para cinema e teatro, retoma o rock autoral com o primeiro álbum de canções próprias.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Kika%20Simone%20Sil%C3%AAncio" target="_blank" rel="noopener">Silêncio</a></li><li><a href="https://open.spotify.com/search/Kika%20Simone%20Instantes" target="_blank" rel="noopener">Instantes</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/41CuNCvvExWPTbpgfRQz1F" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://kikasimone.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+  </div>
+  <p class="co">Divide o line-up com: La Brasa Lunera Candombe</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="lo que te voy a decir rio grande do sul punk rock selecionada pelo edital de bandas, a banda chega ao morrostock 2026 &#x27;pra fazer barulho e provocar reflexoes&#x27; — com hino proprio, &#x27;hardcore de vagabunda&#x27;. edital de bandas gabro demais">
+  <div class="card-top">
+    <h3>Lo Que Te Voy A Decir</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Rio Grande do Sul</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">punk</span><span class="tag">rock</span></div>
+  <p class="bio">Selecionada pelo Edital de Bandas, a banda chega ao Morrostock 2026 &#x27;pra fazer barulho e provocar reflexões&#x27; — com hino próprio, &#x27;Hardcore de Vagabunda&#x27;.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://open.spotify.com/search/Lo%20Que%20Te%20Voy%20A%20Decir%20Hardcore%20de%20Vagabunda" target="_blank" rel="noopener">Hardcore de Vagabunda</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Lo%20Que%20Te%20Voy%20A%20Decir" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: Gabro Demais</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="edital" data-search="gabro demais santa maria / rs indie-pop experimental diy &#x27;i love bands and i love computers&#x27;: o projeto de gabriel borges comecou em santa maria em 2018 na banda cheeba cheeba e hoje experimenta entre o rock e o indie-pop experimental. gabriel tambem lidera a banda pop hard pop. edital de bandas lo que te voy a decir">
+  <div class="card-top">
+    <h3>Gabro Demais</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Santa Maria / RS</p>
+  <div class="badge-row"><span class="badge b-edital">Edital de Bandas</span></div>
+  <div class="tags"><span class="tag">indie-pop experimental</span><span class="tag">DIY</span></div>
+  <p class="bio">&#x27;I love bands and I love computers&#x27;: o projeto de Gabriel Borges começou em Santa Maria em 2018 na banda Cheeba Cheeba e hoje experimenta entre o rock e o indie-pop experimental. Gabriel também lidera a banda pop Hard Pop.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://gabrodemais.bandcamp.com" target="_blank" rel="noopener">Discografia experimental (Bandcamp)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/artist/5cwmxQ0IL4oBnMLchsZ98V" target="_blank" rel="noopener">Ouvir no Spotify</a>
+    <a class="extra" href="https://gabrodemais.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+  </div>
+  <p class="co">Divide o line-up com: Lo Que Te Voy A Decir</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="circula" data-search="mc leti feat. rima das minas santa maria / rs hip hop funk rap feminino mc leti, nascida na periferia de santa maria, construiu sua trajetoria no hip hop e no funk transformando vivencias negras e autonomia em verso. no morro, reencontra o rima das minas — coletivo feminino e feminista de rap da cidade (mcs leti, mika e nazo) e produtora de rap feminino e lgbtqiapn+ — via edital circula museu. edital circula museu guaviraty pora">
+  <div class="card-top">
+    <h3>MC Leti feat. Rima das Minas</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Santa Maria / RS</p>
+  <div class="badge-row"><span class="badge b-circula">Edital Circula Museu</span></div>
+  <div class="tags"><span class="tag">hip hop</span><span class="tag">funk</span><span class="tag">rap feminino</span></div>
+  <p class="bio">MC Leti, nascida na periferia de Santa Maria, construiu sua trajetória no hip hop e no funk transformando vivências negras e autonomia em verso. No Morro, reencontra o Rima das Minas — coletivo feminino e feminista de rap da cidade (MCs Leti, Mika e Nazo) e produtora de rap feminino e LGBTQIAPN+ — via edital Circula Museu.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://www.youtube.com/watch?v=KI4J-rJaxDs" target="_blank" rel="noopener">Não Tropeça em Mim no Baile (YouTube)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/MC%20Leti%20feat.%20Rima%20das%20Minas" target="_blank" rel="noopener">Buscar no Spotify</a>
+    <a class="extra" href="https://www.youtube.com/channel/UCOR73q81Jn_JvMTl0opLTsw" target="_blank" rel="noopener">Rima das Minas (YouTube)</a>
+  </div>
+  <p class="co">Divide o line-up com: Guaviraty Porã</p>
+</article>
+
+<article class="card" data-region="rs" data-badges="" data-search="guaviraty pora santa maria / rs voz indigena mbya guarani coral coral infantil e infantojuvenil da tekoa guaviraty pora — &#x27;terra da guabiroba boa&#x27; — aldeia mbya guarani localizada no distrito agroindustrial de santa maria. a outra voz indigena da programacao, ao lado de djuena tikuna.  mc leti feat. rima das minas">
+  <div class="card-top">
+    <h3>Guaviraty Porã</h3>
+    <span class="region r-rs">RS</span>
+  </div>
+  <p class="origin">Santa Maria / RS</p>
+  <div class="badge-row"></div>
+  <div class="tags"><span class="tag">voz indígena</span><span class="tag">Mbya Guarani</span><span class="tag">coral</span></div>
+  <p class="bio">Coral infantil e infantojuvenil da Tekoá Guaviraty Porã — &#x27;terra da guabiroba boa&#x27; — aldeia Mbya Guarani localizada no distrito agroindustrial de Santa Maria. A outra voz indígena da programação, ao lado de Djuena Tikuna.</p>
+  <div class="hits">
+    <span class="hits-label">Hits para escutar antes do festival</span>
+    <ul><li><a href="https://www.youtube.com/watch?v=TEHLPK7bew4" target="_blank" rel="noopener">Cantos da Tekoá Guaviraty Porã (YouTube)</a></li></ul>
+  </div>
+  <div class="card-foot">
+    <a class="btn" href="https://open.spotify.com/search/Guaviraty%20Por%C3%A3" target="_blank" rel="noopener">Buscar no Spotify</a>
+    
+  </div>
+  <p class="co">Divide o line-up com: MC Leti feat. Rima das Minas</p>
+</article>
+  </div>
+  <p id="empty">Nenhuma atração encontrada — tente outro termo ou filtro.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Como usar:</strong> use a busca ou os filtros acima, toque no nome das músicas para
+    abrir cada faixa no Spotify e no botão verde para abrir o artista. Os links abrem em nova aba.</p>
+    <p><strong>Fontes:</strong> <a href="https://morrostock.com.br" target="_blank" rel="noopener">morrostock.com.br</a> ·
+    <a href="https://matinal.org/cultura/morrostock-divulga-atracoes-da-proxima-edicao-em-dezembro" target="_blank" rel="noopener">Matinal Jornalismo</a> ·
+    Spotify · YouTube · Wikipedia · redes oficiais dos artistas.</p>
+    <p>Guia independente feito por fãs, para amigos — não é publicação oficial do festival. A ordem
+    dos dias e palcos não havia sido divulgada no anúncio; confira no site oficial. Última
+    atualização: dezembro de 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q='', chip='all';
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var countEl=document.getElementById('count');
+  var emptyEl=document.getElementById('empty');
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+  function apply(){
+    var qn=norm(q.trim()), visible=0;
+    cards.forEach(function(c){
+      var okChip=(chip==='all')||(c.dataset.region===chip)||(chip==='edital'&&c.dataset.badges.indexOf('edital')>-1);
+      var okQ=!qn||c.dataset.search.indexOf(qn)>-1;
+      var show=okChip&&okQ; c.style.display=show?'':'none'; if(show)visible++;
+    });
+    countEl.textContent=visible+' de '+cards.length+' atra'+String.fromCharCode(231)+String.fromCharCode(245)+'es';
+    emptyEl.style.display=visible?'none':'block';
+  }
+  document.getElementById('search').addEventListener('input',function(e){q=e.target.value;apply()});
+  document.querySelectorAll('.chip').forEach(function(ch){
+    ch.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+      ch.classList.add('active'); chip=ch.dataset.chip; apply();
+    });
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
